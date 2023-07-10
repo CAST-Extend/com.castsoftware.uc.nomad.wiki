@@ -85,7 +85,7 @@ Custom objects will be created in Analysis Service as follow:
 ## List of custom objects
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
-| 2129005     |<img src="https://github.com/CAST-Extend/com.castsoftware.uc.nomad/blob/main/Configuration/Languages/NOMAD/res/NOMADProgram.ico" alt="NOMAD Program" width="32" height="32"> |NOMAD Program        |
+| 2129005     |<img src="https://github.com/CAST-Extend/com.castsoftware.uc.nomad/blob/main/Configuration/Languages/NOMAD/res/NOMADProgram.ICO" alt="NOMAD Program" width="32" height="32"> |NOMAD Program        |
 
 <a name="links"></a>
 ## List of links created by the extension   
